@@ -1,0 +1,103 @@
+{
+  "config": {
+    "corpus": "data\\synthetic.txt",
+    "output": "results\\cpu-smoke",
+    "steps": 20,
+    "batch_size": 8,
+    "context": 16,
+    "embedding": 32,
+    "heads": 4,
+    "layers": 1,
+    "learning_rate": 0.002,
+    "seed": 2027,
+    "device": "cpu"
+  },
+  "model_config": {
+    "vocab_size": 34,
+    "context_length": 16,
+    "emb_dim": 32,
+    "n_heads": 4,
+    "n_layers": 1,
+    "drop_rate": 0.0,
+    "qkv_bias": false
+  },
+  "vocabulary": [
+    "\n",
+    " ",
+    ".",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    ":",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w"
+  ],
+  "split_characters": {
+    "train": 2393,
+    "validation": 510,
+    "test": 514
+  },
+  "variants": {
+    "manual": {
+      "parameters": 15360,
+      "training_seconds": 0.21441099999356084,
+      "validation": {
+        "cross_entropy": 2.794244129165464,
+        "perplexity": 16.350265392446893,
+        "tokens": 7904
+      },
+      "test": {
+        "cross_entropy": 2.815310167979045,
+        "perplexity": 16.698354271986574,
+        "tokens": 7968
+      }
+    },
+    "sdpa": {
+      "parameters": 15360,
+      "training_seconds": 0.16919549999875017,
+      "validation": {
+        "cross_entropy": 2.7942441446095825,
+        "perplexity": 16.35026564496233,
+        "tokens": 7904
+      },
+      "test": {
+        "cross_entropy": 2.8153101718090623,
+        "perplexity": 16.69835433594156,
+        "tokens": 7968
+      }
+    }
+  },
+  "corpus_sha256": "d9da38d7caa5c0d6863e5cb3db8940ef28ac72ee471b59f077ae28da73425f35",
+  "environment": {
+    "torch": "2.10.0+cpu",
+    "cuda_available": false,
+    "device": "cpu",
+    "seed": 2027,
+    "cpu_threads": 4
+  }
+}
