@@ -1,6 +1,6 @@
 # NanoLM resume draft
 
-**Stack:** Python, PyTorch, NumPy, Matplotlib, GitHub Actions. **Target roles:** AI Research Intern, ML Engineer. **GitHub URL:** pending public repository creation and user approval.
+**Stack:** Python, PyTorch, NumPy, Matplotlib, GitHub Actions. **Target roles:** AI Research Intern, ML Engineer. **GitHub URL:** https://github.com/kiran797979/nanolm and user approval.
 
 Use the bullets only after reviewing the local repository and publishing it:
 
